@@ -26,8 +26,11 @@ I love building logic, playing with data, and exploring how AI can solve real-wo
 ---
 ## 🌐 Connect With Me
 Let's talk about AI, ML, or global tech opportunities!
+---
+## My contact Number
+* **95899XXXXX**
 
-
+---
 * 📧 **Email:** preettaran90988@gmail.com 
 
 ---

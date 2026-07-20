@@ -20,9 +20,9 @@ I love building logic, playing with data, and exploring how AI can solve real-wo
 * **Editor:** VS Code
 
 ---
-#About My Interest
-* **Dancing
-* ** Coding 
+# About My Interest
+* **Dancing**
+* ** Coding** 
 
 ## 🌐 Connect With Me
 Let's talk about AI, ML, or global tech opportunities!
